@@ -1,0 +1,12 @@
+# Ignorar archivos de configuración con credenciales
+config.py
+.env
+secretos.txt
+
+# Ignorar carpetas de entorno virtual de Python
+venv/
+__pycache__/
+
+# Ignorar archivos temporales de Office y logs
+~$*
+*.log
